@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Amina Bajrektarević",
+    "index": "IB101",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/Lejla-Kadusic/rmas-api/main/api/img/amina.png"
+  },
+  {
+    "id": 2,
+    "name": "Elma Đonlić",
+    "index": "IB102",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/Lejla-Kadusic/rmas-api/main/api/img/elma.png"
+  },
+  {
+    "id": 3,
+    "name": "Faris Ćosić",
+    "index": "IB103",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/Lejla-Kadusic/rmas-api/main/api/img/faris.png"
+  },
+  {
+    "id": 4,
+    "name": "Lejla Kadušić",
+    "index": "IB104",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/Lejla-Kadusic/rmas-api/main/api/img/lejla.png"
+  },
+  {
+    "id": 5,
+    "name": "Šejla Lugavić",
+    "index": "IB105",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/Lejla-Kadusic/rmas-api/main/api/img/sejla.png"
+  },
+  {
+    "id": 6,
+    "name": "Tarik Hodžić",
+    "index": "IB106",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/Lejla-Kadusic/rmas-api/main/api/img/tarik.png"
+  }
+]
